@@ -1,7 +1,7 @@
 {
   "dealership": "Dearborn Motors Ltd",
-  "generated_at": "2026-11-16T16:16:38",
-  "vehicle_count": 754,
+  "generated_at": "2026-11-17T18:07:24",
+  "vehicle_count": 698,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -600,14 +600,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024FORDE-TRANSIT-350 CARGOREAR-WHEEL DRIVE MEDIUM ROOF VAN",
-      "vin": "1FTBW9CM9RKB38566",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1c5651ebf0f2.html",
-      "condition": "new",
-      "price": 69998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024FORDESCAPEPHEV 4DR FRONT-WHEEL DRIVE (700A)",
       "vin": "1FMCU0E19RUB40598",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/622ccc317eb1.html",
@@ -656,20 +648,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024FORDTRANSIT-150 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTYE2Y86RKB56782",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5520b7260cc9.html",
-      "condition": "new"
-    },
-    {
-      "name": "2024FORDTRANSIT-150 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTYE2Y85RKB56742",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4a1ec887b55d.html",
-      "condition": "new",
-      "price": 61995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025FORDBRONCOBADLANDS 4DR 4X4 (334A)",
       "vin": "1FMEE9BP4SLA88862",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0756c5c6324c.html",
@@ -684,12 +662,6 @@
       "condition": "new",
       "price": 52880.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2025FORDESCAPEPHEV 4DR FRONT-WHEEL DRIVE (700A)",
-      "vin": "1FMCU0E16SUB62595",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/088a004d1692.html",
-      "condition": "new"
     },
     {
       "name": "2025FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
@@ -740,6 +712,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025FORDMAVERICKLOBO HIGH ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
+      "vin": "3FTCW8PA2SRA90876",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d84ed1b74e69.html",
+      "condition": "new"
+    },
+    {
       "name": "2025FORDRANGERLARIAT 4X4 SUPERCREW 5 FT. BOX",
       "vin": "1FTER4KP1SLE42669",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/448c28999244.html",
@@ -760,12 +738,6 @@
       "condition": "new",
       "price": 97695.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCOBADLANDS 4DR 4X4",
-      "vin": "1FMEE9BP7TLA55338",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/246bc5d29bfd.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDBRONCOBADLANDS 4DR 4X4 (334A)",
@@ -804,21 +776,15 @@
       "condition": "new"
     },
     {
-      "name": "2026FORDBRONCO2DR 4X4",
-      "vin": "1FMDE6AH6TLA87962",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8247ad57503c.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDBRONCO4DR 4X4 (101A)",
       "vin": "1FMEE6BH2TLB30664",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ea9dd11e687e.html",
       "condition": "new"
     },
     {
-      "name": "2026FORDBRONCO2DR 4X4 (101A)",
-      "vin": "1FMDE6AH2TLB78954",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c27c0812f11a.html",
+      "name": "2026FORDBRONCO4DR 4X4",
+      "vin": "1FMEE6BH6TLB79804",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0f8c0944fa57.html",
       "condition": "new"
     },
     {
@@ -844,12 +810,6 @@
       "condition": "new",
       "price": 62585.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCOBIG BEND 4DR 4X4 (222A)",
-      "vin": "1FMEE7BH3TLA47735",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6836c7b733d0.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDBRONCOBIG BEND 4DR 4X4",
@@ -883,12 +843,6 @@
     },
     {
       "name": "2026FORDBRONCOBIG BEND 4DR 4X4 (222A)",
-      "vin": "1FMDE7BH9TLB17377",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/234870fd601d.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDBRONCOBIG BEND 4DR 4X4 (222A)",
       "vin": "1FMEE7BH3TLA77575",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9c6ec471567b.html",
       "condition": "new"
@@ -911,12 +865,6 @@
       "name": "2026FORDBRONCOBIG BEND 4DR 4X4 (222A)",
       "vin": "1FMEE7BH1TLB49941",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/57f7a5402b1d.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDBRONCOBIG BEND 4DR 4X4",
-      "vin": "1FMDE7BH3TLB63173",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ff221906c4ed.html",
       "condition": "new"
     },
     {
@@ -960,6 +908,24 @@
       "condition": "new"
     },
     {
+      "name": "2026FORDBRONCOOUTER BANKS 4DR 4X4",
+      "vin": "1FMDE8BH1TLB75232",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5a492a45f20b.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDBRONCOOUTER BANKS 4DR 4X4",
+      "vin": "1FMEE8BH0TLB80541",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7694362c5d36.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDBRONCOOUTER BANKS 4DR 4X4 (314A)",
+      "vin": "1FMEE8BP8TLB69293",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/92ff96fe0145.html",
+      "condition": "new"
+    },
+    {
       "name": "2026FORDBRONCORAPTOR 4DR 4X4 (374A)",
       "vin": "1FMEE0RR3TLB13867",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6d87536cebb9.html",
@@ -1000,6 +966,14 @@
       "condition": "new"
     },
     {
+      "name": "2026FORDBRONCO SPORTBADLANDS 4DR 4X4",
+      "vin": "3FMCR9DA7TRF42304",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2ac7b58b6e1a.html",
+      "condition": "new",
+      "price": 49540.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
       "vin": "3FMCR9BN0TRE10006",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/29666bfa1a8c.html",
@@ -1008,27 +982,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
-      "vin": "3FMCR9BN7TRE70347",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3a1f77fae877.html",
-      "condition": "new",
-      "price": 40860.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
       "vin": "3FMCR9BN5TRE37489",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/134b96a720ab.html",
       "condition": "new",
       "price": 41140.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
-      "vin": "3FMCR9BNXTRE85814",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/42acbb4eb22b.html",
-      "condition": "new",
-      "price": 39510.0,
       "price_currency": "CAD"
     },
     {
@@ -1048,14 +1006,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
-      "vin": "3FMCR9BN7TRE50826",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ea4d7b735e05.html",
-      "condition": "new",
-      "price": 41865.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
       "vin": "3FMCR9BNXTRF37507",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3606b753e0e2.html",
@@ -1069,14 +1019,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/58fc48434a23.html",
       "condition": "new",
       "price": 42280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
-      "vin": "3FMCR9BN0TRF02412",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/94bbbef3e5f2.html",
-      "condition": "new",
-      "price": 39380.0,
       "price_currency": "CAD"
     },
     {
@@ -1105,16 +1047,26 @@
     },
     {
       "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
-      "vin": "3FMCR9BNXTRF11599",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/58e718914492.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
       "vin": "3FMCR9BN5TRF34398",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/233f5c3af796.html",
       "condition": "new",
       "price": 41030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
+      "vin": "3FMCR9BN8TRF42334",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1ad1d41f9b54.html",
+      "condition": "new",
+      "price": 37530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDBRONCO SPORTBIG BEND 4DR 4X4",
+      "vin": "3FMCR9BN4TRF42590",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6b54136af489.html",
+      "condition": "new",
+      "price": 47685.0,
       "price_currency": "CAD"
     },
     {
@@ -1131,14 +1083,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cdd130042cb9.html",
       "condition": "new",
       "price": 49310.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4",
-      "vin": "3FMCR9CN0TRE19769",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/eae38eb5945e.html",
-      "condition": "new",
-      "price": 41940.0,
       "price_currency": "CAD"
     },
     {
@@ -1163,14 +1107,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9f03b17e53c2.html",
       "condition": "new",
       "price": 44335.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
-      "vin": "3FMCR9CN4TRF29661",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/225e90fbd3aa.html",
-      "condition": "new",
-      "price": 45465.0,
       "price_currency": "CAD"
     },
     {
@@ -1236,11 +1172,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
-      "vin": "3FMCR9CN0TRF38261",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/006e09247f9b.html",
+      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4",
+      "vin": "3FMCR9CN5TRF42869",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4e89de93f622.html",
       "condition": "new",
-      "price": 46475.0,
+      "price": 49930.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
+      "vin": "3FMCR9CN8TRF42414",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f10f79c47355.html",
+      "condition": "new",
+      "price": 44580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
+      "vin": "3FMCR9CN7TRF42226",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2596bfc03603.html",
+      "condition": "new",
+      "price": 43535.0,
       "price_currency": "CAD"
     },
     {
@@ -1252,33 +1204,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDEXPLORERACTIVE 4DR 4X4 (100A)",
-      "vin": "1FMUK8DH4TGC09159",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4597df983d97.html",
-      "condition": "new",
-      "price": 58095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDEXPLORERACTIVE 4DR 4X4 (200A)",
-      "vin": "1FMUK8DH6TGC18557",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/05c0099e1d9b.html",
-      "condition": "new",
-      "price": 57280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDEXPLORERACTIVE 4DR 4X4 (200A)",
       "vin": "1FMUK8DHXTGC51044",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fda6f4b28350.html",
-      "condition": "new",
-      "price": 57195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDEXPLORERACTIVE 4DR 4X4 (200A)",
-      "vin": "1FMUK8DH3TGC50527",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/345a4cc2b30e.html",
       "condition": "new",
       "price": 57195.0,
       "price_currency": "CAD"
@@ -1300,6 +1228,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026FORDEXPLORERACTIVE 4DR 4X4 (200A)",
+      "vin": "1FMUK8DH4TGC50892",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/486f50f6a972.html",
+      "condition": "new"
+    },
+    {
       "name": "2026FORDEXPLORERST 4DR 4X4 (400A)",
       "vin": "1FMWK8GC6TGB01893",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d09011195db1.html",
@@ -1316,25 +1250,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDEXPLORERST 4DR 4X4",
-      "vin": "1FMWK8GC7TGB24468",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cfab3d65127a.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDEXPLORERST 4DR 4X4 (400A)",
       "vin": "1FMWK8GCXTGB34945",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/982dae2979f6.html",
       "condition": "new",
       "price": 72945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDEXPLORERST-LINE 4DR 4X4 (300A)",
-      "vin": "1FMUK8KHXTGB84660",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8b53d1499378.html",
-      "condition": "new",
-      "price": 63195.0,
       "price_currency": "CAD"
     },
     {
@@ -1355,12 +1275,6 @@
       "name": "2026FORDEXPLORERST-LINE 4DR 4X4",
       "vin": "1FMUK8KH7TGB86124",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b3e9b0d52722.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDEXPLORERST-LINE 4DR 4X4",
-      "vin": "1FMUK8KH7TGC08011",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1b6ecb24e8e5.html",
       "condition": "new"
     },
     {
@@ -1388,22 +1302,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150KING RANCH 4X4 SUPERCREW CAB 6.5 FT. BOX (601A)",
-      "vin": "1FTFW6LD0TFB77353",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/84a93fed0261.html",
-      "condition": "new",
-      "price": 98805.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150KING RANCH 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW6L89TFC56362",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3356cfb0b7af.html",
-      "condition": "new",
-      "price": 100385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150KING RANCH 4X4 SUPERCREW CAB 5.5 FT. BOX (601A)",
       "vin": "1FTFW6LDXTFB84875",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/70bbdd9aa6ef.html",
@@ -1416,7 +1314,7 @@
       "vin": "1FTFW5LD2TFA11359",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/70f724074362.html",
       "condition": "new",
-      "price": 80765.0,
+      "price": 79515.0,
       "price_currency": "CAD"
     },
     {
@@ -1424,7 +1322,7 @@
       "vin": "1FTFW5L83TKD41330",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/de6b4e5cfd2a.html",
       "condition": "new",
-      "price": 77530.0,
+      "price": 76280.0,
       "price_currency": "CAD"
     },
     {
@@ -1432,7 +1330,7 @@
       "vin": "1FTFW5L8XTFA12763",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/43b977d40acf.html",
       "condition": "new",
-      "price": 85220.0,
+      "price": 83970.0,
       "price_currency": "CAD"
     },
     {
@@ -1440,7 +1338,7 @@
       "vin": "1FTFW5L80TFA44492",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ec6f2dec5681.html",
       "condition": "new",
-      "price": 90870.0,
+      "price": 89620.0,
       "price_currency": "CAD"
     },
     {
@@ -1448,7 +1346,7 @@
       "vin": "1FTFW5L84TFA36766",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/15d61aa1adcf.html",
       "condition": "new",
-      "price": 81420.0,
+      "price": 80170.0,
       "price_currency": "CAD"
     },
     {
@@ -1456,15 +1354,7 @@
       "vin": "1FTFW5LD2TFA66443",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c337117c8f52.html",
       "condition": "new",
-      "price": 90670.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
-      "vin": "1FTFW5LD4TFB39649",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8b75b844f90c.html",
-      "condition": "new",
-      "price": 85990.0,
+      "price": 89420.0,
       "price_currency": "CAD"
     },
     {
@@ -1472,7 +1362,7 @@
       "vin": "1FTFW5LDXTFB42684",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7f6547db9be3.html",
       "condition": "new",
-      "price": 81865.0,
+      "price": 80615.0,
       "price_currency": "CAD"
     },
     {
@@ -1480,15 +1370,7 @@
       "vin": "1FTFW5L87TFB38210",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/25346b9e4222.html",
       "condition": "new",
-      "price": 85090.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW5L8XTFA61168",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/faed668f2267.html",
-      "condition": "new",
-      "price": 87295.0,
+      "price": 83840.0,
       "price_currency": "CAD"
     },
     {
@@ -1496,7 +1378,7 @@
       "vin": "1FTFW5L89TFB78076",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b9034f651a9d.html",
       "condition": "new",
-      "price": 82005.0,
+      "price": 80755.0,
       "price_currency": "CAD"
     },
     {
@@ -1510,7 +1392,7 @@
       "vin": "1FTFW5L89TFB41626",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bfd185de159c.html",
       "condition": "new",
-      "price": 89300.0,
+      "price": 88050.0,
       "price_currency": "CAD"
     },
     {
@@ -1522,60 +1404,34 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX",
-      "vin": "1FTFW5LD7TFB46093",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cb416a40e7e6.html",
-      "condition": "new",
-      "price": 88895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW5LD5TFA49930",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6954ea3a878d.html",
-      "condition": "new",
-      "price": 92265.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
       "vin": "1FTFW5LD0TFB46601",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/68aa5930bf82.html",
-      "condition": "new",
-      "price": 93125.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
       "vin": "1FTFW5LD4TFB42678",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5652daabcd64.html",
-      "condition": "new",
-      "price": 93565.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
-      "vin": "1FTFW5LD2TFB55459",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f27488bd44f3.html",
-      "condition": "new",
-      "price": 85190.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
       "vin": "1FTFW5L87TFB67335",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ee6b91631e1b.html",
-      "condition": "new",
-      "price": 96820.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW5L86TKD81840",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/805b007330cf.html",
-      "condition": "new",
-      "price": 88735.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
@@ -1617,26 +1473,10 @@
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
-      "vin": "1FTFW5LD9TFB87972",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f8a02aabb403.html",
-      "condition": "new",
-      "price": 92170.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
       "vin": "1FTFW5LD5TFB98211",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c52217d0b22b.html",
       "condition": "new",
       "price": 92970.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
-      "vin": "1FTFW5L51TFC40754",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/87efd3e041a7.html",
-      "condition": "new",
-      "price": 87720.0,
       "price_currency": "CAD"
     },
     {
@@ -1661,14 +1501,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e785e292096b.html",
       "condition": "new",
       "price": 91844.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
-      "vin": "1FTFW5LDXTFC07291",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/23eddaa317fd.html",
-      "condition": "new",
-      "price": 91790.0,
       "price_currency": "CAD"
     },
     {
@@ -1703,31 +1535,11 @@
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
-      "vin": "1FTFW5LD5TFB94174",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a447b7740dfa.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
-      "vin": "1FTFW5L87TFC29090",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bb931f6756f4.html",
-      "condition": "new",
-      "price": 86495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
       "vin": "1FTFW5L87TFC11298",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7344d4ae6ccc.html",
       "condition": "new",
       "price": 86945.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW5LD4TFC55935",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/208a559cfcdc.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
@@ -1776,14 +1588,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
-      "vin": "1FTFW5LD5TFB89041",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f91a155b3f2f.html",
-      "condition": "new",
-      "price": 90095.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW5LD7TFB83824",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/318e79faff8e.html",
@@ -1800,17 +1604,73 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW5L81TKD63780",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e0d41f32fe7b.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
       "vin": "1FTFW5LD3TFC29083",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/edb0f4d6bb3b.html",
       "condition": "new",
       "price": 93270.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (502A)",
+      "vin": "1FTFW5L80TFC52985",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/469f9dfe3080.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
+      "vin": "1FTFW5L87TFC52627",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b06f872e61b1.html",
+      "condition": "new",
+      "price": 86380.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX",
+      "vin": "1FTFW5LD2TFC53679",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/124839fe1f83.html",
+      "condition": "new",
+      "price": 92795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX",
+      "vin": "1FTFW5L86TFC53915",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d3a6300e5120.html",
+      "condition": "new",
+      "price": 86165.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX",
+      "vin": "1FTFW5LDXTFC46561",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6869db211082.html",
+      "condition": "new",
+      "price": 93595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 6.5 FT. BOX (502A)",
+      "vin": "1FTFW5L86TFC53106",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/98dee511361f.html",
+      "condition": "new",
+      "price": 87470.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX (501A)",
+      "vin": "1FTFW5L80TFC62254",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9ccea4dfd885.html",
+      "condition": "new",
+      "price": 81540.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150LARIAT 4X4 SUPERCREW CAB 5.5 FT. BOX",
+      "vin": "1FTFW5LD2TFC61457",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e9d9c4389b01.html",
+      "condition": "new",
+      "price": 95000.0,
       "price_currency": "CAD"
     },
     {
@@ -1846,32 +1706,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150PLATINUM 4X4 SUPERCREW CAB 5.5 FT. BOX (703A)",
-      "vin": "1FTFW7LD6TFC06635",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a76ab98fdc74.html",
-      "condition": "new",
-      "price": 121835.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150PLATINUM 4X4 SUPERCREW CAB 5.5 FT. BOX (702A)",
       "vin": "1FTFW7L83TFC56332",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/05ccbacd1042.html",
       "condition": "new",
       "price": 113165.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (801A)",
-      "vin": "1FTFW1RG7TFB50543",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8ae874224bb5.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (801A)",
-      "vin": "1FTFW1RG4TFB50550",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/126980049fa2.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (802A)",
@@ -1901,12 +1741,6 @@
       "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (802A)",
       "vin": "1FTFW1RG3TFB89775",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/190df6e3c8b3.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (802A)",
-      "vin": "1FTFW1RG7TFB89780",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/55f72acc4d96.html",
       "condition": "new"
     },
     {
@@ -1970,18 +1804,6 @@
       "condition": "new"
     },
     {
-      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (801A)",
-      "vin": "1FTFW1RG4TFB50547",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f855ecf19559.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW1RG9TFC17059",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e2439de9b057.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (802A)",
       "vin": "1FTFW1RG0TFB89779",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/681499d70419.html",
@@ -2003,6 +1825,18 @@
       "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW1RG5TFA92691",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/71a48750ac69.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (801A)",
+      "vin": "1FTFW1RG1TFC05150",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/876e34dc3a47.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150RAPTOR 4X4 SUPERCREW CAB 5.5 FT. BOX (801A)",
+      "vin": "1FTFW1RG8TFC09227",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/dd6df8fe8ea1.html",
       "condition": "new"
     },
     {
@@ -2078,28 +1912,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150STX 4X4 SUPERCREW CAB 5.5 FT. BOX (201A)",
-      "vin": "1FTEW2LP4TKD68909",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/29c3c9ca816a.html",
+      "name": "2026FORDF-150STX 4X4 SUPERCREW CAB 5.5 FT. BOX (200A)",
+      "vin": "1FTEW2LP2TFC27667",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4ef2524f35e4.html",
       "condition": "new",
-      "price": 58070.0,
+      "price": 58150.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026FORDF-150STX 4X4 SUPERCREW CAB 5.5 FT. BOX (200A)",
-      "vin": "1FTEW2LP0TKF16554",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ecbc160bd145.html",
-      "condition": "new",
-      "price": 58460.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150STX 4X4 SUPERCREW CAB 5.5 FT. BOX (201A)",
-      "vin": "1FTEW2LP0TKE96693",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ae0b67d2077e.html",
-      "condition": "new",
-      "price": 62585.0,
-      "price_currency": "CAD"
+      "vin": "1FTEW2LPXTKF12026",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3685e546b1b9.html",
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402B)",
@@ -2158,14 +1982,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L83TFB49151",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/13a328902324.html",
-      "condition": "new",
-      "price": 75250.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
       "vin": "1FTFW4L81TFB42067",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d6b39975cc25.html",
@@ -2198,14 +2014,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L85TFB72530",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0ef29aa249a2.html",
-      "condition": "new",
-      "price": 75225.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
       "vin": "1FTFW4L82TFB47469",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/945a351e38e7.html",
@@ -2222,27 +2030,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
-      "vin": "1FTFW4L8XTFB67324",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/77bc1b7a5f94.html",
-      "condition": "new",
-      "price": 99795.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW4L83TFB61672",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/90477999ae69.html",
       "condition": "new",
       "price": 90795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L51TFB75544",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/30178620202b.html",
-      "condition": "new",
-      "price": 77175.0,
       "price_currency": "CAD"
     },
     {
@@ -2286,14 +2078,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L58TFC11312",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a054dcdb241c.html",
-      "condition": "new",
-      "price": 75925.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
       "vin": "1FTFW4L87TFC15409",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c9192c58e6c3.html",
@@ -2318,27 +2102,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L80TFB55974",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3792c7badc24.html",
-      "condition": "new",
-      "price": 88524.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402B)",
       "vin": "1FTFW4L80TFC26848",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c4912c86f0aa.html",
       "condition": "new",
       "price": 83500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
-      "vin": "1FTFW4L85TFC29390",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a7b370ba863f.html",
-      "condition": "new",
-      "price": 77000.0,
       "price_currency": "CAD"
     },
     {
@@ -2350,36 +2118,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW4L89TFC27416",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/77c2881945b6.html",
+      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (401A)",
+      "vin": "1FTFW4L81TFC51001",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9d9e5c593fc1.html",
       "condition": "new",
-      "price": 87375.0,
+      "price": 74000.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XL HYBRID 4X4 SUPERCREW CAB 6.5 FT. BOX (104A)",
-      "vin": "1FTFW1FD7TFB37401",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c2c86aed1a9a.html",
-      "condition": "new",
-      "price": 69495.0,
-      "price_currency": "CAD"
+      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402B)",
+      "vin": "1FTFW4L57TFC19773",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3d896742665f.html",
+      "condition": "new"
     },
     {
-      "name": "2026FORDF-150XL 4X4 SUPERCAB 6.5 FT. BOX (101A)",
-      "vin": "1FTFX1L86TKD81553",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/26e716c804e5.html",
-      "condition": "new",
-      "price": 64295.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XL 4X4 SUPERCAB 6.5 FT. BOX (101A)",
-      "vin": "1FTFX1L82TKD81260",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2d3168b95357.html",
-      "condition": "new",
-      "price": 64295.0,
-      "price_currency": "CAD"
+      "name": "2026FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
+      "vin": "1FTFW4L86TFC19189",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/dcc6b4e74e1a.html",
+      "condition": "new"
     },
     {
       "name": "2026FORDF-150XL 4X4 SUPERCAB 6.5 FT. BOX (103A)",
@@ -2389,8 +2145,8 @@
     },
     {
       "name": "2026FORDF-150XL 4X4 SUPERCAB 6.5 FT. BOX (101A)",
-      "vin": "1FTEX1LP6TKF11785",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/112475b9fed8.html",
+      "vin": "1FTEX1LPXTKF11837",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/78661588205f.html",
       "condition": "new"
     },
     {
@@ -2407,14 +2163,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2f5354f4f8ef.html",
       "condition": "new",
       "price": 74490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (302A)",
-      "vin": "1FTFW3L55TFA11966",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9077494f2142.html",
-      "condition": "new",
-      "price": 87295.0,
       "price_currency": "CAD"
     },
     {
@@ -2594,14 +2342,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (302A)",
-      "vin": "1FTFW3L83TFA69052",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/39fdaac99d5d.html",
-      "condition": "new",
-      "price": 83785.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (303A)",
       "vin": "1FTFW3L80TKD71356",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f20d56877136.html",
@@ -2698,14 +2438,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (303A)",
-      "vin": "1FTFW3LD1TFB81846",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/59fb3bcdda1a.html",
-      "condition": "new",
-      "price": 80305.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (303A)",
       "vin": "1FTFW3LD2TFB83279",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/70467d980f1b.html",
@@ -2723,32 +2455,8 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
-      "vin": "1FTEW3LP2TKE66360",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e510cc03e80d.html",
-      "condition": "new",
-      "price": 59145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
-      "vin": "1FTEW3LP9TKE66307",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1f94656eed06.html",
-      "condition": "new",
-      "price": 59145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
       "vin": "1FTEW3LPXTKE66543",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c95ab6ea25d5.html",
-      "condition": "new",
-      "price": 59145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
-      "vin": "1FTEW3LP0TKE71833",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4ef4f27be76f.html",
       "condition": "new",
       "price": 59145.0,
       "price_currency": "CAD"
@@ -2768,12 +2476,6 @@
       "condition": "new",
       "price": 71710.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX",
-      "vin": "1FTFW3L80TKE26257",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/191e8a377670.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (302A)",
@@ -2831,14 +2533,6 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L80TFB94901",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/84fb92c8478d.html",
-      "condition": "new",
-      "price": 68060.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
       "vin": "1FTFW3L84TFB98420",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/434d9beb9e0f.html",
       "condition": "new",
@@ -2851,14 +2545,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6beb18b312ad.html",
       "condition": "new",
       "price": 67095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3LD3TFB99538",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/65bf5c2711ec.html",
-      "condition": "new",
-      "price": 71070.0,
       "price_currency": "CAD"
     },
     {
@@ -2910,49 +2596,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
-      "vin": "1FTFW3L80TKF20476",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/87103c14d081.html",
-      "condition": "new",
-      "price": 71725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L85TFC26175",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/65e5d75f9067.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L8XTFC26611",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/341d32c2c4fd.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L83TFC26983",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/313976bf1a63.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
       "vin": "1FTFW3L83TFC26370",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ae6ad30562bc.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L80TFC25970",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/018c874fa484.html",
       "condition": "new",
       "price": 67560.0,
       "price_currency": "CAD"
@@ -2963,44 +2609,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d51eca3566ad.html",
       "condition": "new",
       "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L8XTFC25894",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e4adab0ce0e8.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L82TFC26554",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1ec6c7212d40.html",
-      "condition": "new",
-      "price": 67560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTEW3LP5TKE54834",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2b2f9153b640.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFX3L59TKF30622",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3338d609b3fd.html",
-      "condition": "new",
-      "price": 63380.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (303A)",
-      "vin": "1FTFW3L53TKE52065",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9dc38f4edd5b.html",
-      "condition": "new",
-      "price": 87230.0,
       "price_currency": "CAD"
     },
     {
@@ -3025,30 +2633,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/30f0b9915993.html",
       "condition": "new",
       "price": 82755.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L88TKE52511",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1c05bf07af4c.html",
-      "condition": "new",
-      "price": 64165.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L88TKE54159",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/26aad7e48cb7.html",
-      "condition": "new",
-      "price": 64240.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L83TKE62489",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/779b3cd569a6.html",
-      "condition": "new",
-      "price": 63520.0,
       "price_currency": "CAD"
     },
     {
@@ -3095,14 +2679,6 @@
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW3L52TKE67656",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/830a63f32d2f.html",
-      "condition": "new",
-      "price": 74760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3L52TKE72288",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/93454b7d4b49.html",
       "condition": "new",
       "price": 74760.0,
       "price_currency": "CAD"
@@ -3157,14 +2733,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c81e2c16316a.html",
       "condition": "new",
       "price": 77850.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (302A)",
-      "vin": "1FTFW3L84TKE02625",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a6ac2f6aae20.html",
-      "condition": "new",
-      "price": 69360.0,
       "price_currency": "CAD"
     },
     {
@@ -3233,34 +2801,10 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX",
-      "vin": "1FTFW3L50TFB79241",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/db5129a62f9a.html",
-      "condition": "new",
-      "price": 75335.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX",
       "vin": "1FTFW3L85TKF02314",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1b6517e9f058.html",
       "condition": "new",
       "price": 76435.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L8XTKE88636",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1da17781fbe1.html",
-      "condition": "new",
-      "price": 63615.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
-      "vin": "1FTEW3LP6TKE53479",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/60fa1855d209.html",
-      "condition": "new",
-      "price": 66410.0,
       "price_currency": "CAD"
     },
     {
@@ -3297,14 +2841,6 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
-      "vin": "1FTFW3L87TFC11337",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/940b3499bd77.html",
-      "condition": "new",
-      "price": 72030.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
       "vin": "1FTFW3LD5TFC10765",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/565669851508.html",
       "condition": "new",
@@ -3317,14 +2853,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/117e0305053a.html",
       "condition": "new",
       "price": 73685.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
-      "vin": "1FTFW3L88TKF22895",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/54d6d53bc23d.html",
-      "condition": "new",
-      "price": 66130.0,
       "price_currency": "CAD"
     },
     {
@@ -3381,12 +2909,6 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3L8XTKF44879",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9e81aba60ffd.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTFW3L84TKF45431",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/837b117d286e.html",
       "condition": "new",
@@ -3402,43 +2924,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
-      "vin": "1FTFW3L82TKF41197",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2e347f64c2d3.html",
-      "condition": "new",
-      "price": 63995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3L87TKF44614",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bcde74b49f1b.html",
-      "condition": "new",
-      "price": 73405.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
       "vin": "1FTFW3LD1TFC56125",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/98b71e473bfb.html",
       "condition": "new",
       "price": 90900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3L58TFC25642",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fdde36b8660d.html",
-      "condition": "new",
-      "price": 74860.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3LD3TFC29444",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/827cd14cbdc9.html",
-      "condition": "new",
-      "price": 57720.0,
       "price_currency": "CAD"
     },
     {
@@ -3459,27 +2949,103 @@
     },
     {
       "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
-      "vin": "1FTFW3L54TFC25069",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/51e3c7e13350.html",
+      "vin": "1FTEW3LP5TFC30181",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/35911597e80e.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTEW3LP0TFC29228",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0f1b5a45e615.html",
       "condition": "new",
-      "price": 76060.0,
+      "price": 68535.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (301A)",
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTFW3LD6TFC49512",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3593623d2928.html",
+      "condition": "new",
+      "price": 73625.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTFW3L84TKF63170",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1cf4828af5ee.html",
+      "condition": "new",
+      "price": 68885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTFW3L58TKE98944",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/61401abfea0c.html",
+      "condition": "new",
+      "price": 71385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (303A)",
+      "vin": "1FTEW3LP7TFC19795",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/73c515e794ff.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (301A)",
+      "vin": "1FTFW3LD5TFB74074",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bcb157918a49.html",
+      "condition": "new",
+      "price": 69460.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
       "vin": "1FTEW3LPXTFC38910",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/739ff648dd6d.html",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d1b18bb38b34.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTFW3L88TKF68663",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7f49466e9191.html",
       "condition": "new",
-      "price": 70819.0,
+      "price": 67710.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-250XL 4X4 SD CREW CAB 6.75 FT. BOX (600A)",
-      "vin": "1FT8W2BA4TEE79730",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a59277d31dd1.html",
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (303A)",
+      "vin": "1FTEW3LP8TFC19594",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0b2d41332848.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
+      "vin": "1FTFW3LD4TFB68587",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7a6cc98671fe.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (302A)",
+      "vin": "1FTFW3L84TKE83819",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0429b4c047fc.html",
       "condition": "new",
-      "price": 71384.0,
+      "price": 71410.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTEW3LP4TFB78851",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/87103eeaf901.html",
+      "condition": "new",
+      "price": 64675.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX",
+      "vin": "1FTFW3LD9TFC35782",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/775be0eda940.html",
+      "condition": "new"
     },
     {
       "name": "2026FORDF-250XLT 4X4 SD CREW CAB 8 FT. BOX",
@@ -3536,11 +3102,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-350LARIAT 4X4 SD CREW CAB 6.75 FT. BOX SRW (618A)",
+      "name": "2026FORDF-350LARIAT 4X4 SD CREW CAB 8 FT. BOX SRW",
+      "vin": "1FT8W3BT0TEE87105",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/294e4b277bbd.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-350LARIAT 4X4 SD CREW CAB 8 FT. BOX SRW",
       "vin": "1FT8W3BM2TEE89396",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/78be609d9d4e.html",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/15f3e282e4fd.html",
       "condition": "new",
-      "price": 116804.0,
+      "price": 113704.0,
       "price_currency": "CAD"
     },
     {
@@ -3557,22 +3129,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/51c44ee899ce.html",
       "condition": "new",
       "price": 145974.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-350PLATINUM 4X4 SD CREW CAB 6.75 FT. BOX SRW (713A)",
-      "vin": "1FT8W3BT9TED93904",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c55dc4266c8e.html",
-      "condition": "new",
-      "price": 118199.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-350PLATINUM 4X4 SD CREW CAB 8 FT. BOX SRW (713A)",
-      "vin": "1FT8W3BM4TEE36666",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/af25b52ea0cd.html",
-      "condition": "new",
-      "price": 132955.0,
       "price_currency": "CAD"
     },
     {
@@ -3608,14 +3164,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDF-350XL 4X4 SD CREW CAB 6.75 FT. BOX SRW (610A)",
-      "vin": "1FT8W3BTXTEF42546",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/46319b9c8077.html",
-      "condition": "new",
-      "price": 83789.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
       "vin": "1FT8W3BT9TED80456",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/156d3607933c.html",
@@ -3633,14 +3181,6 @@
     },
     {
       "name": "2026FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
-      "vin": "1FT8W3BT9TEF42442",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/695eaedbf1fb.html",
-      "condition": "new",
-      "price": 86630.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
       "vin": "1FT8W3BM2TEE75661",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c7e3f96bae55.html",
       "condition": "new",
@@ -3653,14 +3193,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0ae406a23cb6.html",
       "condition": "new",
       "price": 96024.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDF-350XLT 4X4 SD CREW CAB 8 FT. BOX SRW",
-      "vin": "1FT8W3BT4TEE88970",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c9e0caa60a2d.html",
-      "condition": "new",
-      "price": 91724.0,
       "price_currency": "CAD"
     },
     {
@@ -3683,12 +3215,6 @@
       "name": "2026FORDF-450LARIAT 4X4 SD CREW CAB 8 FT. BOX (678A)",
       "vin": "1FT8W4DT2TEF41636",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6ed0cb572d20.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDF-550 CHASSISXL 4X4 SD CREW CAB DRW (660A)",
-      "vin": "1FDSW5HN7TEC27905",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6bb4a88ac5bd.html",
       "condition": "new"
     },
     {
@@ -3808,34 +3334,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (302A)",
-      "vin": "3FTTW8JA9TRB42594",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/544855dac544.html",
-      "condition": "new",
-      "price": 41345.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (302A)",
-      "vin": "3FTTW8JA6TRA95833",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8170274d54f9.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (301A)",
-      "vin": "3FTTW8J33TRB20530",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1d0d430d661e.html",
-      "condition": "new",
-      "price": 45245.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (301A)",
-      "vin": "3FTTW8J3XTRB42718",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7baf416de60f.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
       "vin": "3FTTW8JAXTRB19079",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e50eb33723ec.html",
@@ -3850,21 +3348,21 @@
       "condition": "new"
     },
     {
-      "name": "2026FORDMAVERICKXLT FRONT-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
-      "vin": "3FTTW8H38TRA97784",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/58832394b9e1.html",
+      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
+      "vin": "3FTTW8J36TRB32557",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/53468961e468.html",
       "condition": "new"
     },
     {
       "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
-      "vin": "3FTTW8J38TRB27571",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7ff9c31b5010.html",
+      "vin": "3FTTW8JA3TRA83316",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/161e1b4a4be5.html",
       "condition": "new"
     },
     {
-      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX",
-      "vin": "3FTTW8J39TRB42774",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2f4f254ae6db.html",
+      "name": "2026FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (301A)",
+      "vin": "3FTTW8J33TRB20530",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8c40af989378.html",
       "condition": "new"
     },
     {
@@ -4008,22 +3506,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDMUSTANG MACH-EGT 4DR ALL-WHEEL DRIVE (400A)",
-      "vin": "3FMTK4SX6TMA09355",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/73835ac861e8.html",
-      "condition": "new",
-      "price": 70015.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3SU4TMA04378",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b39eafad3f77.html",
-      "condition": "new",
-      "price": 62230.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
       "vin": "3FMTK3SU4TMA11847",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/db6e398db271.html",
@@ -4053,14 +3535,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3b1a021fc4eb.html",
       "condition": "new",
       "price": 53035.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3SU4TMA15008",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/97ff9052ef86.html",
-      "condition": "new",
-      "price": 56590.0,
       "price_currency": "CAD"
     },
     {
@@ -4101,14 +3575,6 @@
     },
     {
       "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3SU6TMA24695",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/96c968fbc58c.html",
-      "condition": "new",
-      "price": 56175.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
       "vin": "3FMTK3SU3TMA24203",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3deb65963d36.html",
       "condition": "new",
@@ -4116,37 +3582,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3SU2TMA17453",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/75af7868cfb7.html",
-      "condition": "new",
-      "price": 57454.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3SU8TMA14055",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1f68c3694797.html",
-      "condition": "new",
-      "price": 52235.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
-      "vin": "3FMTK3S50TMA24331",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2c5e9de495a5.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
       "vin": "3FMTK3SU4TMA24033",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5effff733002.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
-      "vin": "3FMTK3SU2TMA24080",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/39a781ca2498.html",
       "condition": "new"
     },
     {
@@ -4189,12 +3627,6 @@
     },
     {
       "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
-      "vin": "3FMTK3SU5TMA24784",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4b8bc80223ba.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
       "vin": "3FMTK3SU0TMA32663",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/05d2ba2205e2.html",
       "condition": "new",
@@ -4223,16 +3655,16 @@
     },
     {
       "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK3S58TMA24481",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2729cb48708d.html",
+      "vin": "3FMTK3S56TMA18386",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/70d4fececde6.html",
       "condition": "new"
     },
     {
-      "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE (100A)",
-      "vin": "3FMTK1S56TMA12589",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/1e7cdb9f5144.html",
+      "name": "2026FORDMUSTANG MACH-EPREMIUM 4DR ALL-WHEEL DRIVE (300A)",
+      "vin": "3FMTK3SUXTMA34369",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fd514d504ac8.html",
       "condition": "new",
-      "price": 49160.0,
+      "price": 54860.0,
       "price_currency": "CAD"
     },
     {
@@ -4294,20 +3726,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK1SU3TMA23170",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cba166dddcbe.html",
-      "condition": "new",
-      "price": 47675.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE (100A)",
-      "vin": "3FMTK1S52TMA24688",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bbbcd21cbd6a.html",
-      "condition": "new"
-    },
-    {
       "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE (100A)",
       "vin": "3FMTK1S52TMA33178",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ae3f4c5bc594.html",
@@ -4325,20 +3743,16 @@
     },
     {
       "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE (100A)",
-      "vin": "3FMTK1SU2TMA25640",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/613557ac6ce5.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE (100A)",
-      "vin": "3FMTK1SU4TMA23176",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/34b59cc6672a.html",
-      "condition": "new"
+      "vin": "3FMTK1S50TMA33809",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fb6d7f285ef1.html",
+      "condition": "new",
+      "price": 48360.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026FORDMUSTANG MACH-ESELECT 4DR ALL-WHEEL DRIVE",
-      "vin": "3FMTK1SU6TMA21669",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9870821b8bda.html",
+      "vin": "3FMTK1SU6TMA25656",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bce03845c21b.html",
       "condition": "new"
     },
     {
@@ -4393,14 +3807,6 @@
     },
     {
       "name": "2026FORDRANGERLARIAT 4X4 SUPERCREW 5 FT. BOX (500A)",
-      "vin": "1FTER4KP5TLE16366",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2e646b19fce9.html",
-      "condition": "new",
-      "price": 62335.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDRANGERLARIAT 4X4 SUPERCREW 5 FT. BOX (500A)",
       "vin": "1FTER4KP0TLE23841",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fd415dfd308b.html",
       "condition": "new"
@@ -4447,14 +3853,6 @@
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4983fbdd0a61.html",
       "condition": "new",
       "price": 58185.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDRANGERLARIAT 4X4 SUPERCREW 5 FT. BOX (500A)",
-      "vin": "1FTER4KP9TLE08996",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6b886d6277ba.html",
-      "condition": "new",
-      "price": 60385.0,
       "price_currency": "CAD"
     },
     {
@@ -4580,19 +3978,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026FORDRANGERXL 4X4 SUPERCREW 5 FT. BOX (100A)",
-      "vin": "1FTER4PHXTLE37571",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c2ff59acd77d.html",
+      "name": "2026FORDRANGERXL 4X4 SUPERCREW 5 FT. BOX",
+      "vin": "1FTER4PH6TLE33033",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8f09968add5a.html",
       "condition": "new",
-      "price": 45440.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDRANGERXL 4X4 SUPERCREW 5 FT. BOX (100A)",
-      "vin": "1FTER4PH5TLE48672",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/52df97615a29.html",
-      "condition": "new",
-      "price": 46215.0,
+      "price": 44565.0,
       "price_currency": "CAD"
     },
     {
@@ -4608,14 +3998,6 @@
       "condition": "new"
     },
     {
-      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
-      "vin": "1FTER4HH9TLE29444",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/436998da8ee5.html",
-      "condition": "new",
-      "price": 54615.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX",
       "vin": "1FTER4HP0TLE03953",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bc82e8660278.html",
@@ -4626,14 +4008,6 @@
       "vin": "1FTER4HP8TLE23027",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f3c7df025db7.html",
       "condition": "new"
-    },
-    {
-      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX",
-      "vin": "1FTER4HHXTLE16556",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3e926187e5fa.html",
-      "condition": "new",
-      "price": 52080.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX",
@@ -4666,26 +4040,12 @@
       "condition": "new"
     },
     {
-      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
-      "vin": "1FTER4HPXTLE55929",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/81a0eb6a975b.html",
-      "condition": "new",
-      "price": 55220.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX",
       "vin": "1FTER4HP5TLE31893",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/876459dc10fa.html",
       "condition": "new",
       "price": 56785.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
-      "vin": "1FTER4HH9TLE32022",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/148a3e022d0c.html",
-      "condition": "new"
     },
     {
       "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
@@ -4709,16 +4069,14 @@
     },
     {
       "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
-      "vin": "1FTER4HHXTLE51677",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f4c455722bd3.html",
-      "condition": "new",
-      "price": 55000.0,
-      "price_currency": "CAD"
+      "vin": "1FTER4HPXTLE55929",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b1bc4a3df9fc.html",
+      "condition": "new"
     },
     {
-      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX",
-      "vin": "1FTER4HH0TLE53924",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/19d389072c3a.html",
+      "name": "2026FORDRANGERXLT 4X4 SUPERCREW 5 FT. BOX (301A)",
+      "vin": "1FTER4HPXTLE01868",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f85feed953da.html",
       "condition": "new"
     },
     {
@@ -4739,30 +4097,8 @@
     },
     {
       "name": "2026FORDTRANSIT-250 CARGOALL-WHEEL DRIVE MEDIUM ROOF VAN (101A)",
-      "vin": "1FTBR2C89TKB47891",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/097912d67203.html",
-      "condition": "new",
-      "price": 68400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDTRANSIT-250 CARGOALL-WHEEL DRIVE MEDIUM ROOF VAN (101A)",
       "vin": "1FTBR2C8XTKA73557",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/74bfc29d701d.html",
-      "condition": "new"
-    },
-    {
-      "name": "2026FORDTRANSIT-350 CARGOALL-WHEEL DRIVE HIGH ROOF EXT. VAN (101A)",
-      "vin": "1FTBW3UG2TKB25428",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/52d126c567ef.html",
-      "condition": "new",
-      "price": 76865.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026FORDTRANSIT-350 CARGOW/9,900 LB. GVWR ALL-WHEEL DRIVE MEDIUM ROOF VAN",
-      "vin": "1FTBF8C87TKA79943",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6ea1493adeba.html",
       "condition": "new"
     },
     {
@@ -4786,9 +4122,39 @@
       "condition": "new"
     },
     {
+      "name": "2027FORDBRONCO SPORTBADLANDS 4DR 4X4 (400A)",
+      "vin": "3FMCR9DA7VRE21677",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/298360422982.html",
+      "condition": "new"
+    },
+    {
       "name": "2027FORDBRONCO SPORTBIG BEND 4DR 4X4",
       "vin": "3FMCR9BN4VRE04776",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3fccec41c3c6.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
+      "vin": "3FMCR9BN3VRE20175",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e7e9885e7c35.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDBRONCO SPORTBIG BEND 4DR 4X4 (200A)",
+      "vin": "3FMCR9BN2VRE20801",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a8a4aa620a04.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
+      "vin": "3FMCR9CN0VRE20701",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3a77cf833bdb.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDBRONCO SPORTOUTER BANKS 4DR 4X4 (300A)",
+      "vin": "3FMCR9CN5VRE21617",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/43853f63da3d.html",
       "condition": "new"
     },
     {
@@ -4811,8 +4177,8 @@
     },
     {
       "name": "2027FORDEXPEDITION MAXPLATINUM 4DR 4X4",
-      "vin": "1FMJK1M80VEA15057",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ae5157563b09.html",
+      "vin": "1FMJK1MG6VEA32114",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/62e3564e1082.html",
       "condition": "new"
     },
     {
@@ -4840,21 +4206,15 @@
       "condition": "new"
     },
     {
+      "name": "2027FORDEXPLORERACTIVE 4DR 4X4 (200A)",
+      "vin": "1FMUK8DH8VGA60404",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e2a8fef3eb6a.html",
+      "condition": "new"
+    },
+    {
       "name": "2027FORDEXPLORERPLATINUM 4DR 4X4 (600A)",
       "vin": "1FMUK8HH0VGA56275",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0f4746bf7744.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDEXPLORERPLATINUM 4DR 4X4",
-      "vin": "1FMWK8HC2VGA03851",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c80665461eea.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDEXPLORERPLATINUM 4DR 4X4 (600A)",
-      "vin": "1FMWK8HCXVGA03662",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/12f52f352392.html",
       "condition": "new"
     },
     {
@@ -4864,21 +4224,9 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDEXPLORERST 4DR 4X4 (400A)",
-      "vin": "1FMWK8GC5VGA05563",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c3fcbfee34ff.html",
-      "condition": "new"
-    },
-    {
       "name": "2027FORDEXPLORERST-LINE 4DR 4X4 (300A)",
       "vin": "1FMUK8KHXVGA59452",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/bc3898abe68b.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDEXPLORERST-LINE 4DR 4X4 (300A)",
-      "vin": "1FMUK8KH7VGA06773",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/62c817cb93ea.html",
       "condition": "new"
     },
     {
@@ -4900,15 +4248,21 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDEXPLORERTREMOR 4DR 4X4 (801A)",
-      "vin": "1FMWK8JC7VGA58886",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/23c855c9b54a.html",
+      "name": "2027FORDEXPLORERST-LINE 4DR 4X4",
+      "vin": "1FMUK8KH8VGA37806",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c679894e21ae.html",
       "condition": "new"
     },
     {
-      "name": "2027FORDEXPLORERTREMOR 4DR 4X4 (800A)",
-      "vin": "1FMUK8JHXVGA30423",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7f8b3aba44d3.html",
+      "name": "2027FORDEXPLORERST-LINE 4DR 4X4",
+      "vin": "1FMUK8KH3VGA59194",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2ff590ea680f.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDEXPLORERTREMOR 4DR 4X4 (801A)",
+      "vin": "1FMWK8JC7VGA58886",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/23c855c9b54a.html",
       "condition": "new"
     },
     {
@@ -5062,6 +4416,24 @@
       "condition": "new"
     },
     {
+      "name": "2027FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
+      "vin": "1FTFW4L89VFA51468",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/91bdeb6e42ba.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150TREMOR 4X4 SUPERCREW CAB 5.5 FT. BOX (402A)",
+      "vin": "1FTFW4L80VFA51245",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/25e87eea953f.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XL HYBRID",
+      "vin": "1FTFW1FD1VFA62875",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/096a1e1aa446.html",
+      "condition": "new"
+    },
+    {
       "name": "2027FORDF-150XL 4X4 SUPERCAB 6.5 FT. BOX (101A)",
       "vin": "1FTFX1L88VKD03505",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/152157b78bb2.html",
@@ -5110,6 +4482,108 @@
       "condition": "new"
     },
     {
+      "name": "2027FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (300A)",
+      "vin": "1FTFW3L86VKD29454",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a2fee3800b3c.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT 4X4 SUPERCREW CAB 6.5 FT. BOX (300A)",
+      "vin": "1FTFW3L81VKD29412",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a9c8dee6022d.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT 4X4 SUPERCREW CAB 5.5 FT. BOX (302A)",
+      "vin": "1FTEW3LC2VKD31038",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e31d79e36d80.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L86VFA70506",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/01c6643e2094.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L8XVFA68046",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f3922c94e315.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L84VFA66535",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/feb2a874239a.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L89VFA61993",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/63c40d948db9.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L80VFA65835",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c732c6b10b5f.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L81VFA61762",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/046fdfc4b6ab.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L83VFA61102",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/311f2f23dc6c.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L8XVFA64837",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5b6e407aed8b.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L82VFA66243",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3e664e105466.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L8XVFA66393",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/442b500405b1.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L80VFA66127",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/299103c278b1.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L83VFA66400",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3f4d31f2fa43.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L80VFA66807",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/d0bd05d54b91.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-150XLT",
+      "vin": "1FTFW3L52VKD44040",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/59732613afcc.html",
+      "condition": "new"
+    },
+    {
       "name": "2027FORDF-350",
       "vin": "2FT8W3BN0VBA05863",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/b22fcff055c3.html",
@@ -5126,11 +4600,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027FORDF-350LARIAT 4X4 SD CREW CAB 6.75 FT. BOX SRW (618A)",
-      "vin": "1FT8W3BM7VEC20037",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/91e9e8b84afd.html",
+      "name": "2027FORDF-350",
+      "vin": "2FT8W3BM8VBA21946",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/0d89057f9327.html",
       "condition": "new",
-      "price": 121984.0,
+      "price": 133435.0,
       "price_currency": "CAD"
     },
     {
@@ -5168,10 +4642,12 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDF-350PLATINUM 4X4 SD CREW CAB 6.75 FT. BOX SRW",
-      "vin": "1FT8W3BM4VEC20304",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/59b929449c55.html",
-      "condition": "new"
+      "name": "2027FORDF-350LARIAT 4X4 SD CREW CAB 6.75 FT. BOX SRW (618A)",
+      "vin": "1FT8W3BM0VEC20168",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6321d0c472ea.html",
+      "condition": "new",
+      "price": 127768.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027FORDF-350PLATINUM 4X4 SD CREW CAB 8 FT. BOX SRW (713A)",
@@ -5181,15 +4657,43 @@
     },
     {
       "name": "2027FORDF-350PLATINUM 4X4 SD CREW CAB 6.75 FT. BOX SRW (713A)",
-      "vin": "1FT8W3BM9VEC13557",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a2c975c29e5d.html",
-      "condition": "new"
+      "vin": "1FT8W3BM9VEC25126",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/9011f2c265dd.html",
+      "condition": "new",
+      "price": 125899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FORDF-350PLATINUM 4X4 SD CREW CAB 6.75 FT. BOX SRW (713A)",
+      "vin": "2FT8W3BM1VBA04101",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8cfd9e663bb7.html",
+      "condition": "new",
+      "price": 129404.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027FORDF-350XL 4X4 SD CREW CAB 8 FT. BOX SRW (610A)",
-      "vin": "1FT8W3BN4VEC39119",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ea8585ed8284.html",
-      "condition": "new"
+      "vin": "2FT8W3BN4VBA02321",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ecdb4541a9f8.html",
+      "condition": "new",
+      "price": 74184.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FORDF-350XL 4X4 SD CREW CAB 8 FT. BOX SRW (610A)",
+      "vin": "2FT8W3BN9VBA01973",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4c1d4424c163.html",
+      "condition": "new",
+      "price": 74669.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FORDF-350XL 4X4 SD CREW CAB 8 FT. BOX SRW (610A)",
+      "vin": "2FT8W3BN3VBA02004",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7c3c50d96da8.html",
+      "condition": "new",
+      "price": 74669.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
@@ -5294,28 +4798,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
-      "vin": "1FT8W3BM5VEC14690",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/03b13b621bf7.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDF-350XLT 4X4 SD CREW CAB 8 FT. BOX SRW (613A)",
-      "vin": "1FT8W3BM8VEC19074",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cd6f32a213ea.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
-      "vin": "1FT8W3BM7VEC27960",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3db3e5ac14df.html",
-      "condition": "new"
-    },
-    {
       "name": "2027FORDF-350XLT 4X4 SD CREW CAB 8 FT. BOX SRW (613A)",
       "vin": "1FT8W3BM3VEC55223",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3c5c62b279f4.html",
       "condition": "new"
+    },
+    {
+      "name": "2027FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
+      "vin": "2FT8W3BM3VBA19022",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/40321875d753.html",
+      "condition": "new",
+      "price": 106175.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027FORDF-450",
@@ -5324,9 +4818,27 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDF-450PLATINUM 4X4 SD CREW CAB 8 FT. BOX (773A)",
-      "vin": "1FT8W4DM0VEC65999",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/549ff8cef3a9.html",
+      "name": "2027FORDF-550 CHASSIS",
+      "vin": "2FDSX5HT9VBA18885",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/fb253ae570af.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-550 CHASSISXLT 4X4 SD SUPER CAB DRW",
+      "vin": "2FDSX5HT0VBA19021",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/010f5ba81ca5.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-550 CHASSISXLT 4X4 SD SUPER CAB DRW (663A)",
+      "vin": "2FDSX5HT2VBA18209",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8a86a6c61414.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDF-750 GASSUPERCAB",
+      "vin": "1FDPX7AN2VDF06616",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/83af5841cce5.html",
       "condition": "new"
     },
     {
@@ -5336,21 +4848,15 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDTRANSIT-150 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTYE2Y87VKA15343",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/c8c9f40d7852.html",
+      "name": "2027FORDMAVERICKXLT ALL-WHEEL DRIVE SUPERCREW 4.5 FT. BOX (301A)",
+      "vin": "3FTTW8J31VRA19716",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5477cac2f984.html",
       "condition": "new"
     },
     {
-      "name": "2027FORDTRANSIT-150 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTYE2Y84VKA21343",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6c20ddad60a2.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDTRANSIT-150 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTYE2Y8XVKA24635",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7e7b2840f1fe.html",
+      "name": "2027FORDTRANSIT-150 CARGOREAR-WHEEL DRIVE LOW ROOF VAN",
+      "vin": "1FTYE1Y82VKA43545",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/dcb518dccd57.html",
       "condition": "new"
     },
     {
@@ -5360,21 +4866,15 @@
       "condition": "new"
     },
     {
-      "name": "2027FORDTRANSIT-250 CARGOALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTBR2YG2VKA06759",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ff16946109f4.html",
+      "name": "2027FORDTRANSIT-250 CARGOALL-WHEEL DRIVE MEDIUM ROOF VAN",
+      "vin": "1FTBR2CG0VKA35698",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/5f5f90caea30.html",
       "condition": "new"
     },
     {
       "name": "2027FORDTRANSIT-350 CARGOW/9,900 LB. GVWR REAR-WHEEL DRIVE LOW ROOF VAN",
       "vin": "1FTBF1Y83VKA07365",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/a6d3e21a4687.html",
-      "condition": "new"
-    },
-    {
-      "name": "2027FORDTRANSIT-350 CARGOW/9,900 LB. GVWR ALL-WHEEL DRIVE LOW ROOF VAN",
-      "vin": "1FTBF2YGXVKA06422",
-      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/4cc13b145704.html",
       "condition": "new"
     },
     {
@@ -5394,6 +4894,34 @@
       "vin": "1FTBW1Y88VKA35324",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/ce8cb604128f.html",
       "condition": "new"
+    },
+    {
+      "name": "2027FORDTRANSIT-350 CARGOREAR-WHEEL DRIVE MEDIUM ROOF VAN",
+      "vin": "1FTBW9C83VKA12829",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/e2f58c330567.html",
+      "condition": "new"
+    },
+    {
+      "name": "2027FORDTRANSIT-350 CARGOW/9,900 LB. GVWR ALL-WHEEL DRIVE LOW ROOF VAN",
+      "vin": "1FTBF2YGXVKA06422",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/dafe91458af2.html",
+      "condition": "new"
+    },
+    {
+      "name": "2026FORDF-350PLATINUM 4X4 SD CREW CAB 6.75 FT. BOX SRW (713A)",
+      "vin": "1FT8W3BM3TED18382",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f32f7f7d027b.html",
+      "condition": "new",
+      "price": 140974.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027FORDF-350XLT 4X4 SD CREW CAB 6.75 FT. BOX SRW (613A)",
+      "vin": "1FT8W3BM1VEC15836",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2fa704083f17.html",
+      "condition": "new",
+      "price": 107800.0,
+      "price_currency": "CAD"
     }
   ]
 }
