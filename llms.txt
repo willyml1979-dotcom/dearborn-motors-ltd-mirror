@@ -4,7 +4,7 @@
 
 ## Inventory
 - [Used vehicles](https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/): 105 vehicles, updated regularly
-- [New vehicles](https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/): 610 vehicles, updated regularly
+- [New vehicles](https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/): 622 vehicles, updated regularly
 - [Inventory feed](https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/inventory.json): structured JSON, index of all vehicles with VIN, year, make, model and price; full details are on each vehicle page
 
 ## Resources

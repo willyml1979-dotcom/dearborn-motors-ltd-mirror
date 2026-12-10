@@ -1,6 +1,6 @@
 # Dearborn Motors Ltd.
 
- dealership in Kamloops. AI-readable inventory mirror, about 715 vehicles.
+ dealership in Kamloops. AI-readable inventory mirror, about 727 vehicles.
 
 - Official website: https://www.dearbornford.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/

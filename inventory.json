@@ -1,7 +1,7 @@
 {
   "dealership": "Dearborn Motors Ltd",
-  "generated_at": "2026-12-09T17:37:32",
-  "vehicle_count": 715,
+  "generated_at": "2026-12-10T12:14:32",
+  "vehicle_count": 727,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -634,6 +634,78 @@
       "vin": "3VVUC7B28TM016921",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/f227f7e3d238.html",
       "condition": "used"
+    },
+    {
+      "name": "New2027FordBronco SportOuter Banks",
+      "vin": "3FMCR9CN6VRE05104",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/529d7caee1b1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordExplorerST-Line",
+      "vin": "1FMUK8KH0VGA05254",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/231aca5631cd.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordF-150XLT",
+      "vin": "1FTFW3L80VFA05974",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/f3c12a3fa540.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordF750SUPER CAB DOCK HGT",
+      "vin": "1FDPX7AN2VDF06616",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2e888309a85a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordMaverickXLT",
+      "vin": "3FTTW8J3XVRA03532",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/cd931dadad1a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWLariat",
+      "vin": "1FT8W3BM2VEC65936",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/6925d1f26643.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWLariat",
+      "vin": "1FT8W3BM0VEC20168",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8eca92e57b6c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWLariat",
+      "vin": "1FT8W3BM1VEC17764",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/2b0d096a9f13.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8W3BM6VBA01730",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/7ae0f4372097.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "1FT8W3BM1VEC27761",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/8d12bebfa877.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8W3BM1VBA05801",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/3d13f8ae1964.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8X3BM4VBA04087",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/new/79fb737f601f.html",
+      "condition": "new"
     },
     {
       "name": "2024FORDBRONCOBADLANDS 4DR 4X4",
