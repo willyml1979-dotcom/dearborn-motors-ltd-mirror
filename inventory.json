@@ -1,10 +1,82 @@
 {
   "dealership": "Dearborn Motors Ltd",
-  "generated_at": "2026-11-18T19:21:42",
-  "vehicle_count": 703,
+  "generated_at": "2026-12-09T17:37:32",
+  "vehicle_count": 715,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Used2018SubaruOutbackLimited",
+      "vin": "4S4BSFNC2J3237870",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/87ac290a6997.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2020ToyotaTacoma",
+      "vin": "5TFDZ5BNXLX054026",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/152761292949.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2021HyundaiPalisade",
+      "vin": "KM8R3DHE2MU246645",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/8b9b8b0abf67.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2022FordRangerXLT",
+      "vin": "1FTER4FH9NLD00738",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/fea29f3b553a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023ChevroletSilverado 1500RST",
+      "vin": "1GCUDEE87PZ262931",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/f157b581eafc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023FordBronco4 DR ADVANCED",
+      "vin": "1FMEE5DH5PLB22863",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/f58eedbf8797.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023FordF-1504x4 Supercrew-145",
+      "vin": "1FTEW1E8XPFD01147",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/c2b834b4615a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2023GMCSierra 1500Elevation",
+      "vin": "3GTPUCEK3PG166971",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/b7e561a1b6c1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordEscapeActive",
+      "vin": "1FMCU9GN9RUA30445",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/9a4801f8a316.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordSuper Duty F-350 SRW",
+      "vin": "1FT8W3BT7REF92846",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/4c65ca2bccb6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024JeepCompassNorth",
+      "vin": "3C4NJDBN4RT122993",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/337fc73a4e93.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025FordEscapeActive",
+      "vin": "1FMCU9GN0SUA37399",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/cbc2781c3191.html",
+      "condition": "used"
+    },
     {
       "name": "2017InfinitiQ603.0t Red Sport 400 2dr All-Wheel Drive Coupe",
       "vin": "JN1FV7EL5HM700241",
