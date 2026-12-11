@@ -1,7 +1,7 @@
 {
   "dealership": "Dearborn Motors Ltd",
-  "generated_at": "2026-12-10T12:14:32",
-  "vehicle_count": 727,
+  "generated_at": "2026-12-10T21:06:58",
+  "vehicle_count": 728,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -75,6 +75,12 @@
       "name": "Used2025FordEscapeActive",
       "vin": "1FMCU9GN0SUA37399",
       "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/cbc2781c3191.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026FordF-150Lariat",
+      "vin": "1FTFW5L80TFA44492",
+      "url": "https://willyml1979-dotcom.github.io/dearborn-motors-ltd-mirror/used/5c2851519296.html",
       "condition": "used"
     },
     {
